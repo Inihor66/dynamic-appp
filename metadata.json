@@ -1,0 +1,10 @@
+{
+  "name": "dymanic app develpoer",
+  "description": "A professional-grade audit management platform with advanced privacy controls and intuitive role simulation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
